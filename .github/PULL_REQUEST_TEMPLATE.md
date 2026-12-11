@@ -1,5 +1,8 @@
 ## 💡 Summary
 
+## 🔥 Priority
+- [ ] 🔥 急件：請盡快 review
+
 ## 🛠 Type of Change
 - [ ] Bug fix
 - [ ] New feature
